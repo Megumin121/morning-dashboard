@@ -1,9 +1,9 @@
 {
   "city": "Уфа",
-  "temperature": -5.1,
-  "feels_like": -5.1,
-  "wind_speed": 1.9,
+  "temperature": -5.7,
+  "feels_like": -5.7,
+  "wind_speed": 2.3,
   "symbol": "cloudy",
   "precipitation": 0.0,
-  "updated": "2026-11-29T12:03:37.700692+00:00"
+  "updated": "2026-11-29T13:22:50.884733+00:00"
 }
