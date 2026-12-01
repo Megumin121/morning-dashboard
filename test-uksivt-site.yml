@@ -1,3 +1,4 @@
+
 name: Test UKSIVT website
 
 on:
@@ -8,10 +9,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Check schedule website
+      - name: Inspect schedule page scripts
         run: |
           python - <<'PY'
           import urllib.request
+          import re
+          from urllib.parse import urljoin
 
           url = "https://schedule.uksivt.ru/public?mode=group&id=67"
 
@@ -20,18 +23,52 @@ jobs:
               headers={"User-Agent": "Mozilla/5.0"}
           )
 
-          try:
-              response = urllib.request.urlopen(request, timeout=30)
+          with urllib.request.urlopen(request, timeout=30) as response:
               html = response.read().decode("utf-8", errors="replace")
 
               print("STATUS:", response.status)
               print("PAGE LENGTH:", len(html))
-              print("HAS SCHEDULE:", "расписание" in html.lower())
-              print("HAS CHANGES:", "изменения" in html.lower())
-              print("PAGE PREVIEW:")
-              print(html)
 
-          except Exception as e:
-              print("ERROR:", repr(e))
-              raise
+          scripts = re.findall(
+              r'<script[^>]+src=["\']([^"\']+)',
+              html,
+              re.IGNORECASE
+          )
+
+          print("\nSCRIPT FILES:")
+
+          for script in scripts:
+              full_url = urljoin(url, script)
+              print("\nFILE:", full_url)
+
+              try:
+                  req = urllib.request.Request(
+                      full_url,
+                      headers={"User-Agent": "Mozilla/5.0"}
+                  )
+
+                  with urllib.request.urlopen(req, timeout=30) as response:
+                      js = response.read().decode("utf-8", errors="replace")
+
+                  print("STATUS:", response.status)
+                  print("LENGTH:", len(js))
+
+                  endpoints = re.findall(
+                      r"""https?://[^"'`\s]+|["'`](/[^"'`\s]*api[^"'`\s]*)["'`]""",
+                      js,
+                      re.IGNORECASE
+                  )
+
+                  print("POSSIBLE API URLS:")
+                  for endpoint in sorted(set(endpoints)):
+                      print(endpoint)
+
+                  print("KEYWORDS:")
+                  for word in ["fetch(", "axios", "schedule", "changes"]:
+                      if word.lower() in js.lower():
+                          print("FOUND:", word)
+
+              except Exception as error:
+                  print("SCRIPT ERROR:", repr(error))
           PY
+
