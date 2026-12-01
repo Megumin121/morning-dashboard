@@ -29,7 +29,7 @@ jobs:
               print("HAS SCHEDULE:", "расписание" in html.lower())
               print("HAS CHANGES:", "изменения" in html.lower())
               print("PAGE PREVIEW:")
-              print(html[:1500])
+              print(html)
 
           except Exception as e:
               print("ERROR:", repr(e))
