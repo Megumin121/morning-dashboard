@@ -1,4 +1,3 @@
-
 name: Test UKSIVT website
 
 on:
@@ -71,4 +70,3 @@ jobs:
               except Exception as error:
                   print("SCRIPT ERROR:", repr(error))
           PY
-
