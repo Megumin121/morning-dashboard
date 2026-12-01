@@ -1,0 +1,35 @@
+
+name: Test UKSIVT website
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check schedule website
+        run: |
+          python - <<'PY'
+          import urllib.request
+
+          url = "https://schedule.uksivt.ru/public?mode=group&id=67"
+          request = urllib.request.Request(
+              url,
+              headers={"User-Agent": "Mozilla/5.0"}
+          )
+
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  html = response.read().decode("utf-8", errors="replace")
+                  print("STATUS:", response.status)
+                  print("PAGE LENGTH:", len(html))
+                  print("HAS SCHEDULE:", "расписание" in html.lower())
+                  print("HAS CHANGES:", "изменения" in html.lower())
+                  print("PAGE PREVIEW:")
+                  print(html[:1500])
+          except Exception as e:
+              print("ERROR:", repr(e))
+              raise
+          PY
+ 
