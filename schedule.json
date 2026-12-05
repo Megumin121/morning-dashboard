@@ -13,7 +13,7 @@
           "only_on": "",
           "other_time": null,
           "parity": null,
-          "room": "114",
+          "room": "2",
           "start": "09:40",
           "sub": {
             "cancel": false,
@@ -161,7 +161,7 @@
       "lessons": [
         {
           "additional": false,
-          "cancelled": true,
+          "cancelled": false,
           "end": "09:30",
           "group": "",
           "note": "",
@@ -172,9 +172,13 @@
           "room": "320",
           "start": "08:00",
           "sub": {
-            "cancel": true,
-            "note": "пары не будет · часы вычитаны",
-            "was": ""
+            "cancel": false,
+            "group": "",
+            "note": "замена",
+            "room": "320",
+            "teacher": "Хайбрахманов Р. М.",
+            "title": "Уголовное право",
+            "was": "Иностранный язык в профессиональной деятельности — Валеева З. М."
           },
           "teacher": "Валеева З. М.",
           "title": "Иностранный язык в профессиональной деятельности"
@@ -203,26 +207,6 @@
       "lessons": [
         {
           "additional": false,
-          "cancelled": true,
-          "end": "13:35",
-          "group": "",
-          "note": "",
-          "num": 3,
-          "only_on": "",
-          "other_time": null,
-          "parity": null,
-          "room": "118",
-          "start": "12:05",
-          "sub": {
-            "cancel": true,
-            "note": "пары не будет · часы вычитаны",
-            "was": ""
-          },
-          "teacher": "Иделбаева У. В.",
-          "title": "Учебная практика"
-        },
-        {
-          "additional": false,
           "cancelled": false,
           "end": "15:15",
           "group": "",
@@ -254,20 +238,28 @@
           "title": "Уголовное право"
         },
         {
-          "additional": true,
+          "additional": false,
           "cancelled": false,
           "end": "18:35",
           "group": "",
-          "note": "дополнительная пара: восполняет снятые на неделе",
+          "note": "",
           "num": 6,
-          "only_on": "доставлена · только 3 декабря",
+          "only_on": "",
           "other_time": null,
           "parity": null,
-          "room": "312",
+          "room": "Спорт. зал",
           "start": "17:05",
-          "sub": null,
-          "teacher": "Хайбрахманов Р. М.",
-          "title": "Уголовное право"
+          "sub": {
+            "cancel": false,
+            "group": "",
+            "note": "замена на другом часе · только 3 декабря",
+            "room": "Спорт. зал",
+            "teacher": "Белослудцева А. В.",
+            "title": "6-я пара: Физическая культура",
+            "was": "3-я пара: Учебная практика — Иделбаева У. В."
+          },
+          "teacher": "Иделбаева У. В.",
+          "title": "Учебная практика"
         }
       ],
       "name": "Четверг"
@@ -289,7 +281,7 @@
           "start": "13:45",
           "sub": {
             "cancel": true,
-            "note": "пары не будет · часы вычитаны",
+            "note": "пары не будет",
             "was": ""
           },
           "teacher": "Шангареева Г. Ф.",
@@ -309,11 +301,27 @@
           "start": "15:25",
           "sub": {
             "cancel": true,
-            "note": "пары не будет · часы вычитаны",
+            "note": "пары не будет",
             "was": ""
           },
           "teacher": "Кильсенбаев Э. Р.",
           "title": "Судоустройство и правоохранительные органы"
+        },
+        {
+          "additional": true,
+          "cancelled": false,
+          "end": "16:55",
+          "group": "",
+          "note": "дополнительная пара: восполняет снятые на неделе",
+          "num": 5,
+          "only_on": "доставлена · только 4 декабря",
+          "other_time": null,
+          "parity": null,
+          "room": "Гимнаст. зал",
+          "start": "15:25",
+          "sub": null,
+          "teacher": "Белослудцева А. В.",
+          "title": "Физическая культура"
         },
         {
           "additional": false,
@@ -329,11 +337,27 @@
           "start": "17:05",
           "sub": {
             "cancel": true,
-            "note": "пары не будет · часы вычитаны",
+            "note": "пары не будет",
             "was": ""
           },
           "teacher": "Хайбрахманов Р. М.",
           "title": "Уголовный процесс"
+        },
+        {
+          "additional": true,
+          "cancelled": false,
+          "end": "18:35",
+          "group": "",
+          "note": "дополнительная пара: восполняет снятые на неделе",
+          "num": 6,
+          "only_on": "доставлена · только 4 декабря",
+          "other_time": null,
+          "parity": null,
+          "room": "Гимнаст. зал",
+          "start": "17:05",
+          "sub": null,
+          "teacher": "Белослудцева А. В.",
+          "title": "Физическая культура"
         }
       ],
       "name": "Пятница"
@@ -371,11 +395,27 @@
           "start": "09:40",
           "sub": {
             "cancel": true,
-            "note": "пары не будет · часы вычитаны",
+            "note": "пары не будет",
             "was": ""
           },
           "teacher": "Хайбрахманов Р. М.",
           "title": "Уголовный процесс"
+        },
+        {
+          "additional": true,
+          "cancelled": false,
+          "end": "11:10",
+          "group": "",
+          "note": "дополнительная пара: восполняет снятые на неделе",
+          "num": 2,
+          "only_on": "доставлена · только 5 декабря",
+          "other_time": null,
+          "parity": null,
+          "room": "Гимнаст. зал",
+          "start": "09:40",
+          "sub": null,
+          "teacher": "Белослудцева А. В.",
+          "title": "Физическая культура"
         },
         {
           "additional": false,
@@ -391,7 +431,7 @@
           "start": "11:20",
           "sub": {
             "cancel": true,
-            "note": "пары не будет · часы вычитаны",
+            "note": "пары не будет",
             "was": ""
           },
           "teacher": "Кильсенбаев Э. Р.",
